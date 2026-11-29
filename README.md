@@ -1,3 +1,5 @@
+![XY Spirograph cover](cover.png)
+
 # XY Spirograph
 
 A Tiny Tapeout SKY130 micro-tile project that draws four selectable patterns on an oscilloscope in XY mode. The Verilog design generates two 4-bit coordinates that drive external R-2R DACs.
